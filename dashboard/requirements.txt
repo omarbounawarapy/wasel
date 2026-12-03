@@ -2,5 +2,5 @@
 # ==-pinned to what pip resolved on 26 Sept 2026, same versions as requirements.txt / requirements-dev.txt.
 streamlit==1.65.0
 altair==6.3.0
-httpx==0.28.1
+httpx==0.29.0
 pandas==3.0.6
